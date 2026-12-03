@@ -14,7 +14,7 @@ public abstract class Exercicio {
     this.id = id;
     setNome(nome);
     setGrupoMuscular(grupoMuscular);
-    }
+  }
   
   public int getId() { return id; }
   public void setId(int id) { this.id = id; }
